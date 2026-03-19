@@ -1,6 +1,5 @@
 #include<stdio.h>
 int main(){
-	//salarios//
 	int numero;
 	printf("ingrese numero: ");
 	scanf("%d", &numero);
